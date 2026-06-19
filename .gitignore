@@ -1,0 +1,5 @@
+.mkdocs/
+site/
+.DS_Store
+*.swp
+*~
